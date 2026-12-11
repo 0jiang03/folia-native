@@ -1,13 +1,13 @@
 {
-  "version": "1.1.1",
-  "versionCode": 10200,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.1/Folia-Native-1.1.1-vc10200.apk",
+  "version": "1.1.2",
+  "versionCode": 10300,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.2/Folia-Native-1.1.2-vc10300.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/LjZlLVsF1x",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.1/Folia-Native-1.1.1-vc10200.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.1/Folia-Native-1.1.1-vc10200.apk"
+    "https://aka.doubaocdn.com/s/ywgzhv6KPq",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.2/Folia-Native-1.1.2-vc10300.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.2/Folia-Native-1.1.2-vc10300.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.1",
-  "sha256": "cfc5f6856d78ab25516b144ed28b2a15be4f1026b9db5593cb5b6af2eabe56ab",
-  "notes": "新功能：竖屏播放页歌词逐字高亮与自动滚动；新增播放队列面板（点按跳播、下一首播放）；竖屏搜索页适配封面缩略图列表；系统返回手势按层级收起页面。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.2",
+  "sha256": "feaf35f450e4086a1fda5f5112c1b495528c65ec13727d9fd938c2c83495dc57",
+  "notes": "新功能：手机竖屏界面升级为 Apple Music 形态——底部标签栏（主页/搜索/资料库/我的）、悬浮迷你播放条、点按展开全屏正在播放、封面模糊动态背景、下拉收起、大字号歌词模式与逐字高亮、迷你条左右轻扫切歌、暂停时封面回弹缩小；横屏与平板保持原版封面墙界面。"
 }
