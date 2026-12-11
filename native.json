@@ -1,13 +1,13 @@
 {
-  "version": "1.1.0",
-  "versionCode": 10100,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.0/Folia-Native-1.1.0-vc10100.apk",
+  "version": "1.1.1",
+  "versionCode": 10200,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.1/Folia-Native-1.1.1-vc10200.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/aesgkrlStb",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.0/Folia-Native-1.1.0-vc10100.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.0/Folia-Native-1.1.0-vc10100.apk"
+    "https://aka.doubaocdn.com/s/LjZlLVsF1x",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.1/Folia-Native-1.1.1-vc10200.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.1/Folia-Native-1.1.1-vc10200.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.0",
-  "sha256": "88e79dab8ad11a013c18db94d1475ddc8affd05fa0e385bbdd0adeaa7bc73aac",
-  "notes": "新功能：设置恢复原版侧栏分区（界面/音乐/应用/高级+帮助）；手机竖屏自动切换列表主页+迷你播放条+竖屏播放页，平板与手机横屏保持封面墙 UI；设置分区切换淡入动画。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.1",
+  "sha256": "cfc5f6856d78ab25516b144ed28b2a15be4f1026b9db5593cb5b6af2eabe56ab",
+  "notes": "新功能：竖屏播放页歌词逐字高亮与自动滚动；新增播放队列面板（点按跳播、下一首播放）；竖屏搜索页适配封面缩略图列表；系统返回手势按层级收起页面。"
 }
