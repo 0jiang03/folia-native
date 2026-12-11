@@ -1,13 +1,13 @@
 {
-  "version": "1.0.7",
-  "versionCode": 10007,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.0.7/Folia-Native-1.0.7-vc10007.apk",
+  "version": "1.1.0",
+  "versionCode": 10100,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.0/Folia-Native-1.1.0-vc10100.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/4sv02BRVXn",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.0.7/Folia-Native-1.0.7-vc10007.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.0.7/Folia-Native-1.0.7-vc10007.apk"
+    "https://aka.doubaocdn.com/s/aesgkrlStb",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.0/Folia-Native-1.1.0-vc10100.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.0/Folia-Native-1.1.0-vc10100.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.0.7",
-  "sha256": "113f2e79bd1d313c393a6800a8069ea8705411453b80110ec57237ae7b220030",
-  "notes": "新功能：设置页重排为八个分区并整体紧凑化；新增播放循环模式、播放音量、主页页签、音乐目录与重扫设置；帮助分区新增使用指南；应用内更新支持多源自动换源与 SHA256 完整性校验。修复：设置页修改播放器选项不同步到播放画面的问题。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.0",
+  "sha256": "88e79dab8ad11a013c18db94d1475ddc8affd05fa0e385bbdd0adeaa7bc73aac",
+  "notes": "新功能：设置恢复原版侧栏分区（界面/音乐/应用/高级+帮助）；手机竖屏自动切换列表主页+迷你播放条+竖屏播放页，平板与手机横屏保持封面墙 UI；设置分区切换淡入动画。"
 }
