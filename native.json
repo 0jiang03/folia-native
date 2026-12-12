@@ -1,13 +1,13 @@
 {
-  "version": "1.1.14",
-  "versionCode": 11500,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.14/Folia-Native-1.1.14-vc11500.apk",
+  "version": "1.1.15",
+  "versionCode": 11600,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.15/Folia-Native-1.1.15-vc11600.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/oKxplNfX9V",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.14/Folia-Native-1.1.14-vc11500.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.14/Folia-Native-1.1.14-vc11500.apk"
+    "https://aka.doubaocdn.com/s/orhoXYFpMt",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.15/Folia-Native-1.1.15-vc11600.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.15/Folia-Native-1.1.15-vc11600.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.14",
-  "sha256": "ed577e29821d94f513fc40b859394d3679f685ca2f1febbbe41c19839542f32c",
-  "notes": "这个版本专门修「一打开就只看到本地音乐」这个问题。1) 空曲库页的主按钮改成「登录音源 · 听我喜欢的歌」，点一下就能扫码登录网易云等平台，不用先去设置里找目录；扫描本地音乐退到次位。2) 资料库新增「本地 / 在线」切换，在线里列出「我喜欢的音乐」和你收藏的歌单，点开就是真实曲目，可直接播放。3) 本地一首歌都没有时，主页会自动落到在线页签（横屏/平板一样），不会再把你留在空墙里。4) 已登录但某个平台没有歌单时，会说明是平台没返回，不会白屏。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.15",
+  "sha256": "67f522365e2e041f9854f3e9fc7a0adc15bd799525bfb02b964c1baeb578578c",
+  "notes": "修「已登录却一直显示正在读取在线歌单」：1) 登录一确认就在后台预取歌单，不用等你打开某个页面才开始拉；2) 登录后主页直接显示在线歌单列表（我喜欢的音乐在最前），不再对着一张状态卡干等；3) 读取状态如实显示：读取中/读到几个歌单/失败原因，失败给「重试」按钮；4) 读取跟进从 1.5 秒加快到 0.4 秒。另外设置页加了搜索框（输入 音质/主页页签/歌词舞台 等直接跳到对应分区），并把 主页页签/资料库界面/播放后视图/模组 置顶成常用入口，横屏竖屏都有。"
 }
