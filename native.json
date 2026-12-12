@@ -1,13 +1,13 @@
 {
-  "version": "1.1.12",
-  "versionCode": 11300,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.12/Folia-Native-1.1.12-vc11300.apk",
+  "version": "1.1.13",
+  "versionCode": 11400,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.13/Folia-Native-1.1.13-vc11400.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/KtpPDMpY3L",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.12/Folia-Native-1.1.12-vc11300.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.12/Folia-Native-1.1.12-vc11300.apk"
+    "https://aka.doubaocdn.com/s/l7tNUURgrz",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.13/Folia-Native-1.1.13-vc11400.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.13/Folia-Native-1.1.13-vc11400.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.12",
-  "sha256": "77cf015f2390b020eef9e2291a6ac4e6163090f7da6f9b6ca700843413ab0a6b",
-  "notes": "修复「更新后一直停在还没有本地音乐这一页、进不了播放页和另外两套资料库界面」：曲库为空时应用现在会自己找本地音乐，按上次目录、系统媒体库里音乐最多的目录、音乐/Music/Download/网易云/QQ音乐等常见目录依次扫描，导入完直接进资料库，不再要求先去设置里手填目录；三套界面原先「没有画面」，也正是曲库为空导致，现在都有内容。空状态页新增「扫描本地音乐」「指定目录」「去资料库」三个按钮，扫描进度直接写在页面上。播放页新增「歌曲信息与评论」：展开播放页后，控件条最右侧的 i 按钮或右上角「…」菜单都能打开，信息页显示标题、歌手、专辑、时长、来源、音质、格式、文件大小、队列位置与文件路径；评论页对网易云在线音源拉取真实热评与最新评论，本地曲目和其它音源会如实说明暂不支持。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.13",
+  "sha256": "50e124a0acc68fbf73aee4c07442c492768ad65111fd193fa64f38fcb376208b",
+  "notes": "更新后一直停在空曲库页的问题继续收口，另外把你要的电台和多平台登录补上了。1) 我的页新增「电台」：私人 FM 与各音源电台歌单都在这里，点进去是真实曲目列表，点歌直接播；没登录音源时会说明要先登录。2) 设置里的「主页页签」补上「电台」，横屏主页可以整墙看电台卡片，切换后回到主页立即生效，不用重启。3) 账户页现在支持多平台并存：已登录的平台会列在「已登录的平台」里，可以一键切换；不用退出当前账号，点「登录其他平台」就能再扫一个平台的码，登完继续在这里切换。4) 播放页信息/评论入口补到横屏：展开播放卡片后点封面即可打开歌曲信息与评论（竖屏仍是控件条上的 i 按钮）。"
 }
