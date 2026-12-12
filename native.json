@@ -1,13 +1,13 @@
 {
-  "version": "1.1.8",
-  "versionCode": 10900,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.8/Folia-Native-1.1.8-vc10900.apk",
+  "version": "1.1.9",
+  "versionCode": 11000,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.9/Folia-Native-1.1.9-vc11000.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/UMO9dejRbz",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.8/Folia-Native-1.1.8-vc10900.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.8/Folia-Native-1.1.8-vc10900.apk"
+    "https://aka.doubaocdn.com/s/C5bBe9A6Dy",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.9/Folia-Native-1.1.9-vc11000.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.9/Folia-Native-1.1.9-vc11000.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.8",
-  "sha256": "365daed76f0632cd5ea8880178a96e3a31efb39da2439134d11f2677df4ebbbc",
-  "notes": "修复：点「检查更新」开始下载后没有任何反应、也装不上。原因是下载在后台线程里跑且没有任何进度回传，失败被静默吞掉，同时旧实现拿到的系统下载地址安装器读不到，也没有检查安装未知应用授权。现在改为应用内直连下载：实时显示百分比、已下载体积与当前镜像序号，逐个镜像自动换源，下载完成后校验安装包指纹，再拉起系统安装器；未授权时会直接带你到系统授权页，并在页面留「去授权并安装 / 重试」入口；任何失败都会显示具体原因而不是静默卡住。设置→帮助 与 竖屏「我的」页两处入口都已接入进度条。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.9",
+  "sha256": "c33a0fbf2d1862ef1e9c305593ed7ab03e17667a8822688db522636d2daa88e0",
+  "notes": "取消开屏动画：启动直接进主页，只在页眉显示静态 FOLIA 标志；手机横竖屏来回翻转也不再重播开屏，切换即时完成、播放不中断。竖屏沿用 Apple Music 观感：底部标签栏与悬浮迷你条改为半透明材质加一圈高光描边，列表内容可以滚到条下面形成层次；全屏播放页的三枚控制键改为圆形玻璃质感按钮。资料库列表底部留白改为内容内边距，最后几首不再被迷你条压住。"
 }
