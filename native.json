@@ -1,13 +1,13 @@
 {
-  "version": "1.1.6",
-  "versionCode": 10700,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.6/Folia-Native-1.1.6-vc10700.apk",
+  "version": "1.1.7",
+  "versionCode": 10800,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.7/Folia-Native-1.1.7-vc10800.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/zctUlRxCsD",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.6/Folia-Native-1.1.6-vc10700.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.6/Folia-Native-1.1.6-vc10700.apk"
+    "https://aka.doubaocdn.com/s/xcfJ3vsUbX",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.7/Folia-Native-1.1.7-vc10800.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.7/Folia-Native-1.1.7-vc10800.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.6",
-  "sha256": "7a581c40512a97ad31637e91d5b6e54795595c3ad0f3664695e6a9ce06544270",
-  "notes": "修复：点开设置立即闪退（设置窗正文嵌套纵向滚动导致高度约束异常），现已恢复侧栏固定、正文独立滚动，13 个设置分区逐个实测均可正常打开。修复：高刷屏仍跑 60 帧——此前按应用可用区尺寸匹配显示模式导致永远匹配不上，现按面板物理分辨率匹配并同时下发首选显示模式与首选刷新率，回到前台再申请一次；帧率卡片新增「屏幕 N Hz」真实读数（60Hz 屏幕如实显示 60）。修复：Grid 资料库标题与左上角账户按钮重叠。新增动画：歌词当前行弹簧切换（透明度+缩放+位移）、竖屏全屏播放控制层静置 4 秒自动隐去触摸唤回、设置窗弹簧入场。加固：图片与文件夹选择器改为启动时注册，避免条件组合中注册引发崩溃。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.7",
+  "sha256": "ea3321a7faf83e6612ed55307239201b825e04f7ad8feca33c9c38e5b0a9bda8",
+  "notes": "新增：原版 Monet 歌词动画完整移植到手机竖屏歌词模式——当前行逐字羽化扫字与双层光晕、上下行按距离递减透明度并递增模糊、行切换弹簧缩放与入场位移，参数与原版一致；非当前行不做每帧计算，省电。修复：进入歌词模式后大封面没有让位、把歌词压在下面——现封面连续缩放位移到左上角缩略槽位。修复：设置里的下拉选项会落到窗口折叠线以下看不见——改为浮层选择器，选项始终浮在内容之上。补实：Rhine Lab 资料库界面此前未实现、选中后显示的是旧首页；现按原版档案数据模型原生重建五列循环档案阵列，支持拖动换列、列内滚动、点卡翻出档案详情与档案检索。"
 }
