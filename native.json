@@ -1,13 +1,13 @@
 {
-  "version": "1.1.13",
-  "versionCode": 11400,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.13/Folia-Native-1.1.13-vc11400.apk",
+  "version": "1.1.14",
+  "versionCode": 11500,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.14/Folia-Native-1.1.14-vc11500.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/l7tNUURgrz",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.13/Folia-Native-1.1.13-vc11400.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.13/Folia-Native-1.1.13-vc11400.apk"
+    "https://aka.doubaocdn.com/s/oKxplNfX9V",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.14/Folia-Native-1.1.14-vc11500.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.14/Folia-Native-1.1.14-vc11500.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.13",
-  "sha256": "50e124a0acc68fbf73aee4c07442c492768ad65111fd193fa64f38fcb376208b",
-  "notes": "更新后一直停在空曲库页的问题继续收口，另外把你要的电台和多平台登录补上了。1) 我的页新增「电台」：私人 FM 与各音源电台歌单都在这里，点进去是真实曲目列表，点歌直接播；没登录音源时会说明要先登录。2) 设置里的「主页页签」补上「电台」，横屏主页可以整墙看电台卡片，切换后回到主页立即生效，不用重启。3) 账户页现在支持多平台并存：已登录的平台会列在「已登录的平台」里，可以一键切换；不用退出当前账号，点「登录其他平台」就能再扫一个平台的码，登完继续在这里切换。4) 播放页信息/评论入口补到横屏：展开播放卡片后点封面即可打开歌曲信息与评论（竖屏仍是控件条上的 i 按钮）。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.14",
+  "sha256": "ed577e29821d94f513fc40b859394d3679f685ca2f1febbbe41c19839542f32c",
+  "notes": "这个版本专门修「一打开就只看到本地音乐」这个问题。1) 空曲库页的主按钮改成「登录音源 · 听我喜欢的歌」，点一下就能扫码登录网易云等平台，不用先去设置里找目录；扫描本地音乐退到次位。2) 资料库新增「本地 / 在线」切换，在线里列出「我喜欢的音乐」和你收藏的歌单，点开就是真实曲目，可直接播放。3) 本地一首歌都没有时，主页会自动落到在线页签（横屏/平板一样），不会再把你留在空墙里。4) 已登录但某个平台没有歌单时，会说明是平台没返回，不会白屏。"
 }
