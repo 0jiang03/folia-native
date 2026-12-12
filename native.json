@@ -1,13 +1,13 @@
 {
-  "version": "1.1.11",
-  "versionCode": 11200,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.11/Folia-Native-1.1.11-vc11200.apk",
+  "version": "1.1.12",
+  "versionCode": 11300,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.12/Folia-Native-1.1.12-vc11300.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/xnqIjKckrr",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.11/Folia-Native-1.1.11-vc11200.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.11/Folia-Native-1.1.11-vc11200.apk"
+    "https://aka.doubaocdn.com/s/KtpPDMpY3L",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.12/Folia-Native-1.1.12-vc11300.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.12/Folia-Native-1.1.12-vc11300.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.11",
-  "sha256": "49fd35afa25008c7a2e9e874cf50a5a4f1acffe83afe4b81dde19adae13bdb1c",
-  "notes": "设置→歌词的舞台列表新增两个舞台。「黑胶唱片」：封面上旋转的黑胶，按封面主色发光，唱臂播放时落下、暂停抬起，唱片纹路与固定高光齐全，歌词按当前句逐字扫过，前两句后四句同屏并随距离淡出。「动感波光」：以封面配色铺左右两簇同心声波环与漂移光晕，当前句用整句渐入呈现，可叠一个字词水印。竖屏播放页的歌词模式现在会跟随所选舞台（此前竖屏固定为内置逐字歌词），并针对竖屏改成唱片在上、歌词在下占满宽度；横屏与平板仍为左右分栏。歌词分区新增十六项设置：唱片位置/大小/一圈秒数/封面占比/中心孔/唱臂/高光光泽/弥散投影/字号/显示后续歌词/对齐，波光的配色来源/亮度/流动速度/关键字水印/字号。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.12",
+  "sha256": "77cf015f2390b020eef9e2291a6ac4e6163090f7da6f9b6ca700843413ab0a6b",
+  "notes": "修复「更新后一直停在还没有本地音乐这一页、进不了播放页和另外两套资料库界面」：曲库为空时应用现在会自己找本地音乐，按上次目录、系统媒体库里音乐最多的目录、音乐/Music/Download/网易云/QQ音乐等常见目录依次扫描，导入完直接进资料库，不再要求先去设置里手填目录；三套界面原先「没有画面」，也正是曲库为空导致，现在都有内容。空状态页新增「扫描本地音乐」「指定目录」「去资料库」三个按钮，扫描进度直接写在页面上。播放页新增「歌曲信息与评论」：展开播放页后，控件条最右侧的 i 按钮或右上角「…」菜单都能打开，信息页显示标题、歌手、专辑、时长、来源、音质、格式、文件大小、队列位置与文件路径；评论页对网易云在线音源拉取真实热评与最新评论，本地曲目和其它音源会如实说明暂不支持。"
 }
