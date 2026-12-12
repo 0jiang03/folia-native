@@ -1,13 +1,13 @@
 {
-  "version": "1.1.17",
-  "versionCode": 11800,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.17/Folia-Native-1.1.17-vc11800.apk",
+  "version": "1.1.18",
+  "versionCode": 11900,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.18/Folia-Native-1.1.18-vc11900.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/NUfv3ZfBkK",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.17/Folia-Native-1.1.17-vc11800.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.17/Folia-Native-1.1.17-vc11800.apk"
+    "https://aka.doubaocdn.com/s/ouzliUu24X",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.18/Folia-Native-1.1.18-vc11900.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.18/Folia-Native-1.1.18-vc11900.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.17",
-  "sha256": "67bb69e7eb6bfbf681c4205aad19420211c348e1702101da9fa1776060a08651",
-  "notes": "1) 修横屏三套资料库界面（Grid/Bravais/Rhine）本地为空时只剩本地扫描、点了也进不去在线歌单的问题——已登录时直接列出「我喜欢的音乐」和收藏歌单，点开即可播放，未登录时补上「登录音源」入口；2) 空状态标题跟随真实读取结果，不再出现「读到 3 个歌单」却写「还没有歌单」的自相矛盾；3) 横屏宽屏歌单两列排布，标题与内容不再被账户/设置按钮压住，曲目列表左右留边；4) 登录音源、切换在线歌单的入口改由外层统一接管，任何页面都能唤起。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.18",
+  "sha256": "97836be1e908341cd4090af1848b9cca72505738733d587c8bfb44530503a5c4",
+  "notes": "1) 修竖屏在线歌单里点一首歌后画面自动退回歌单列表的问题（歌其实已经在播）——曲目页状态改为可恢复保存，播放状态刷新不再把它重置；2) 主页新增「在线歌单」入口，本地有歌时也能一键进到网易云「我喜欢的音乐」和收藏歌单，不再只有本地零首时才看得到；3) 时钟/帧率/性能卡片默认位置从左上改到右下竖排，不再压住歌单标题和卡片文字（卡片仍可拖动）。"
 }
