@@ -1,13 +1,13 @@
 {
-  "version": "1.1.4",
-  "versionCode": 10500,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.4/Folia-Native-1.1.4-vc10500.apk",
+  "version": "1.1.5",
+  "versionCode": 10600,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.5/Folia-Native-1.1.5-vc10600.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/t2ViN1rQhJ",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.4/Folia-Native-1.1.4-vc10500.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.4/Folia-Native-1.1.4-vc10500.apk"
+    "https://aka.doubaocdn.com/s/uwD17PPspJ",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.5/Folia-Native-1.1.5-vc10600.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.5/Folia-Native-1.1.5-vc10600.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.4",
-  "sha256": "a94097f291b7adc3e51c0629c688be0354c6c871bac87ea637f9c372f756ba12",
-  "notes": "新功能：搜索页音源切换入口（网易云/QQ/酷狗/波点/汽水逐平台检索，独立于登录会话）；分音源音质（每个音源单独记忆标准/高品质/超高/无损/Hi-Res，切换自动应用）；设置→连接与集成新增多会话切换（已保存登录一键切换）。修复：设置闪退留证机制（崩溃日志查看/复制/清空）与肖像选择器注册时机缺陷。性能：启动即向系统申请同分辨率最高刷新率显示模式（120Hz 面板跑满 120）。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.5",
+  "sha256": "ddf18c7d89174cb17c95a23b0743efad1638c61f681472cb1d83a130ea4da72f",
+  "notes": "新功能：页面转场（进入页面淡入上浮，230ms）、竖屏标签页切换淡入（220ms）、资料库网格封面按序弹入（每格 26ms 递进）；设置→动画与性能新增「界面转场」「网格入场」两个开关可即时关闭。新增：设置→连接与集成「重新登录扫描」，登录态过期时重新拉起扫码流程。"
 }
