@@ -1,13 +1,13 @@
 {
-  "version": "1.1.16",
-  "versionCode": 11700,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.16/Folia-Native-1.1.16-vc11700.apk",
+  "version": "1.1.17",
+  "versionCode": 11800,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.17/Folia-Native-1.1.17-vc11800.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/BY3Gvldwlt",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.16/Folia-Native-1.1.16-vc11700.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.16/Folia-Native-1.1.16-vc11700.apk"
+    "https://aka.doubaocdn.com/s/NUfv3ZfBkK",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.17/Folia-Native-1.1.17-vc11800.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.17/Folia-Native-1.1.17-vc11800.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.16",
-  "sha256": "7dcb154025f3cd0b963a0c15496013fcda2cda017f170c01e532a607a0b277db",
-  "notes": "性能与省电：1) 十处后台轮询全部改为只在前台运行，退到后台立即停止，不再整夜空转耗电；歌单就绪后状态刷新从 3 秒放慢到 8 秒；2) 资料库墙两处图标绘制改为缓存复用，减少动画期间的内存分配；3) 横屏歌单/专辑卡片详情新增「歌曲信息与评论」入口（右下角 i 键），与播放页同一弹层。崩溃日志可在 设置→帮助→崩溃日志 查看与复制。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.17",
+  "sha256": "67bb69e7eb6bfbf681c4205aad19420211c348e1702101da9fa1776060a08651",
+  "notes": "1) 修横屏三套资料库界面（Grid/Bravais/Rhine）本地为空时只剩本地扫描、点了也进不去在线歌单的问题——已登录时直接列出「我喜欢的音乐」和收藏歌单，点开即可播放，未登录时补上「登录音源」入口；2) 空状态标题跟随真实读取结果，不再出现「读到 3 个歌单」却写「还没有歌单」的自相矛盾；3) 横屏宽屏歌单两列排布，标题与内容不再被账户/设置按钮压住，曲目列表左右留边；4) 登录音源、切换在线歌单的入口改由外层统一接管，任何页面都能唤起。"
 }
