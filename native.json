@@ -1,13 +1,13 @@
 {
-  "version": "1.1.10",
-  "versionCode": 11100,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.10/Folia-Native-1.1.10-vc11100.apk",
+  "version": "1.1.11",
+  "versionCode": 11200,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.11/Folia-Native-1.1.11-vc11200.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/57UUC6gyQc",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.10/Folia-Native-1.1.10-vc11100.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.10/Folia-Native-1.1.10-vc11100.apk"
+    "https://aka.doubaocdn.com/s/xnqIjKckrr",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.11/Folia-Native-1.1.11-vc11200.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.11/Folia-Native-1.1.11-vc11200.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.10",
-  "sha256": "3b77955ae67158718eee5c6d0807e8b9812c5b872c231b5cb9871ef1956c04ba",
-  "notes": "竖屏液态玻璃恢复真背景模糊：迷你条与底部标签栏下方的封面和文字会真正被磨砂糊开，不再是半透明色块；全屏播放页三枚圆键同为磨砂材质。设置新增四组：外观「海报墙与网格」（全出血封面、方形卡片、远处卡片最小缩放与最小不透明度、恢复默认）、播放页「控制栏布局」（隐藏进度条、始终显示切歌键、两个自定义按钮槽位、控制栏离底距离、点空白隐藏控件）、歌词「扁平歌词与全局歌词偏移」（正负五秒，可一键归零）、快捷操作「手势自定义」（迷你条轻扫切歌、播放页下拉收起）。存储与备份新增设置备份：导出为 JSON 文件、从文件逐组校验导入，覆盖网格/控制栏/歌词/手势/动画/资料库选择六组，不含账号与曲库。修复导入结果提示在横屏设置窗体里被裁掉看不见的问题。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.11",
+  "sha256": "49fd35afa25008c7a2e9e874cf50a5a4f1acffe83afe4b81dde19adae13bdb1c",
+  "notes": "设置→歌词的舞台列表新增两个舞台。「黑胶唱片」：封面上旋转的黑胶，按封面主色发光，唱臂播放时落下、暂停抬起，唱片纹路与固定高光齐全，歌词按当前句逐字扫过，前两句后四句同屏并随距离淡出。「动感波光」：以封面配色铺左右两簇同心声波环与漂移光晕，当前句用整句渐入呈现，可叠一个字词水印。竖屏播放页的歌词模式现在会跟随所选舞台（此前竖屏固定为内置逐字歌词），并针对竖屏改成唱片在上、歌词在下占满宽度；横屏与平板仍为左右分栏。歌词分区新增十六项设置：唱片位置/大小/一圈秒数/封面占比/中心孔/唱臂/高光光泽/弥散投影/字号/显示后续歌词/对齐，波光的配色来源/亮度/流动速度/关键字水印/字号。"
 }
