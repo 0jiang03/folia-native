@@ -1,13 +1,13 @@
 {
-  "version": "1.1.36",
-  "versionCode": 13700,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.36/Folia-Native-1.1.36-vc13700.apk",
+  "version": "1.1.37",
+  "versionCode": 13800,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.37/Folia-Native-1.1.37-vc13800.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/Yc6HNnSKKG",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.36/Folia-Native-1.1.36-vc13700.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.36/Folia-Native-1.1.36-vc13700.apk"
+    "https://aka.doubaocdn.com/s/g5GlVGbZ8l",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.37/Folia-Native-1.1.37-vc13800.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.37/Folia-Native-1.1.37-vc13800.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.36",
-  "sha256": "a15f81ac3f0e57499c8069ace74e4b81d8109beb73b5ba56db570bcafeaf6f38",
-  "notes": "1) 横屏资料库的三套界面按原版参数重做了：Grid 六边形画布、Bravais 块模板墙、Rhine 立体架，拖动、翻牌、聚焦展开、双指缩放都能用；2) Bravais 新增专辑海报（长按磁贴打开，封面取色、标题排版与入场都做了）、块底板透光三档、横向信息条；3) Rhine 每个歌单列可以单独上下滑，点歌单名进入详情，全部曲目按每列 17 首续排；4) 修了这一轮重构里的编译错误和手势判定的几个问题。设置 → 帮助 → 检查更新 可直接升级。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.37",
+  "sha256": "94b23109d6a189cdeb81efe29221bcca18bd2b29d68ef02e4dc52b4b3832f025",
+  "notes": "1) 动画批 1：横屏资料库的 Grid 六边形墙与 Rhine 立体架加了入场波次——磁贴/列按离左上角的对角线错开 30ms 逐格落回，往上抬 90dp 的落位动画，参数取自原版（错开上限 340ms、单张入场 420ms、smoothstep 缓动）；2) 拖动、捏合、竖滑都不触发这波动画，换页或换歌单时才走一遍，不影响帧率；3) 其余是上一版的三套墙与专辑海报。设置 → 帮助 → 检查更新 可直接升级。"
 }
