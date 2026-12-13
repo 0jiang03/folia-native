@@ -1,13 +1,13 @@
 {
-  "version": "1.1.20",
-  "versionCode": 12100,
-  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.20/Folia-Native-1.1.20-vc12100.apk",
+  "version": "1.1.36",
+  "versionCode": 13700,
+  "download_url": "https://github.com/0jiang03/folia-native/releases/download/v1.1.36/Folia-Native-1.1.36-vc13700.apk",
   "download_mirrors": [
-    "https://aka.doubaocdn.com/s/V0qJRiTSMM",
-    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.20/Folia-Native-1.1.20-vc12100.apk",
-    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.20/Folia-Native-1.1.20-vc12100.apk"
+    "https://aka.doubaocdn.com/s/Yc6HNnSKKG",
+    "https://gh-proxy.com/https://github.com/0jiang03/folia-native/releases/download/v1.1.36/Folia-Native-1.1.36-vc13700.apk",
+    "https://ghfast.top/https://github.com/0jiang03/folia-native/releases/download/v1.1.36/Folia-Native-1.1.36-vc13700.apk"
   ],
-  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.20",
-  "sha256": "507b2b80de4fe3d7698761f2c8cdce14b451fc616954786faeb40efb9365e29e",
-  "notes": "1) 账户页所有行的整行都能点了（原来只有右边一个小图标可点，点文字没反应，看着像没窗口）；2) 登录窗口里可以直接切换音源，并给出二维码缺失时的重试入口，不再空白；3) 竖屏歌词页过滤掉“······”这类间奏占位行，第一句歌词就能正常高亮；4) 当前行未唱到的字也提高到 55% 亮度，歌词页背景压暗减弱，整句更清楚。"
+  "page_url": "https://github.com/0jiang03/folia-native/releases/tag/v1.1.36",
+  "sha256": "a15f81ac3f0e57499c8069ace74e4b81d8109beb73b5ba56db570bcafeaf6f38",
+  "notes": "1) 横屏资料库的三套界面按原版参数重做了：Grid 六边形画布、Bravais 块模板墙、Rhine 立体架，拖动、翻牌、聚焦展开、双指缩放都能用；2) Bravais 新增专辑海报（长按磁贴打开，封面取色、标题排版与入场都做了）、块底板透光三档、横向信息条；3) Rhine 每个歌单列可以单独上下滑，点歌单名进入详情，全部曲目按每列 17 首续排；4) 修了这一轮重构里的编译错误和手势判定的几个问题。设置 → 帮助 → 检查更新 可直接升级。"
 }
